@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SiphoChess.DataPipeline/SiphoChess.DataPipeline.csproj" Id="76c1dc0e-ac19-4c7e-a3bd-a04b2827ae95" />
+  <Project Path="SiphoChess.csproj" />
+</Solution>

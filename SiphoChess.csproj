@@ -1,0 +1,79 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+		<!--
+      Keeps a console window available alongside the WinForms window.
+      Required for UCI mode — without this, stdout is suppressed on Windows
+      and no GUI or Lichess bridge can communicate with the engine.
+    -->
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+	</PropertyGroup>
+
+	<!--
+    NOTE: Parquet.Net and Snappier have been REMOVED from this project.
+    They belong only in SiphoChess.DataPipeline.
+    Keeping them here bloats the engine binary (~2MB+) for no reason.
+  -->
+
+	<ItemGroup>
+		<None Remove="Pieces\black-bishop.png" />
+		<None Remove="Pieces\black-king.png" />
+		<None Remove="Pieces\black-knight.png" />
+		<None Remove="Pieces\black-pawn.png" />
+		<None Remove="Pieces\black-queen.png" />
+		<None Remove="Pieces\black-rook.png" />
+		<None Remove="Pieces\white-bishop.png" />
+		<None Remove="Pieces\white-king.png" />
+		<None Remove="Pieces\white-knight.png" />
+		<None Remove="Pieces\white-pawn.png" />
+		<None Remove="Pieces\white-queen.png" />
+		<None Remove="Pieces\white-rook.png" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Pieces\black-bishop.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\black-king.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\black-knight.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\black-pawn.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\black-queen.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\black-rook.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-bishop.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-king.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-knight.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-pawn.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-queen.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Pieces\white-rook.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+</Project>
